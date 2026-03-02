@@ -1,0 +1,32 @@
+# Haskell compiled files
+*.hi
+*.o
+*.exe
+main
+Main
+*.prof
+*.aux
+*.hp
+*.eventlog
+*.tix
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Stack build files (if using Stack)
+.stack-work/
+
+# Cabal build files (if using Cabal)
+dist/
+dist-newstyle/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
